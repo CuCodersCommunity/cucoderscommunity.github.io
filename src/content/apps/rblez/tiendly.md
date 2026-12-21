@@ -2,9 +2,9 @@
 name: "Tiendly"
 id: "tiendly"
 description: "Tiendly es una plataforma para crear tiendas online en Cuba en minutos, sin comisiones por venta: catálogo, pedidos por WhatsApp y pagos manuales."
-logo: "https://www.tiendly.lat/icons/icon-512.png"
-email: "ceo@tiendly.lat"
-website: "https://www.tiendly.lat"
+logo: "https://www.tiendly.link/icons/icon-512.png"
+email: "hi@tiendly.link"
+website: "https://tiendly.link"
 is_open_source: false
 dev_username: "rblez"
 pubDate: "Oct 4 2026"
@@ -27,4 +27,4 @@ Tiendly es una plataforma para crear tiendas online en Cuba en minutos, sin sabe
 
 ## Planes
 
-Gratis, Pro ($5.99/mes) y Max ($12.99/mes). Sin comisiones por venta en ningún plan.
+Gratis, Pro ($4.99/mes) y Max ($11.99/mes). Sin comisiones por venta en ningún plan.
