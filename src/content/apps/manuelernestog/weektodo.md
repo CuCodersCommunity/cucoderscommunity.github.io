@@ -55,7 +55,7 @@ https://weektodo.me/support-us
 
 ## Contributors
 
-<a href="https://github.com/zuntek/weektodoweb/graphs/contributors">
+<a href="https://github.com/manuelernestog/weektodo/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=zuntek/weektodoweb" />
 </a>
 
